@@ -1,0 +1,9 @@
+En el ámbito del desarrollo de aplicaciones, es fundamental abordar tanto los
+conceptos teóricos como prácticos
+. Es crucial que los programadores comprendan el
+ciclo de vida del desarrollo de software, el cual abarca desde la identificación de
+requerimientos hasta el mantenimiento de la aplicación desplegada
+La
+metodología de desarrollo ágil se ha convertido en un estándar debido a su
+enfoque iterativo y colaborativo, que permite adaptarse a los cambios y entregar
+valor continuo al cliente
